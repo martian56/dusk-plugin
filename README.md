@@ -7,7 +7,7 @@ JSON-RPC on stdin and stdout; this package handles that, so a plugin is a
 
 ```toml
 [dependencies]
-"github.com/martian56/dusk-plugin" = "v0.11.0"
+"github.com/martian56/dusk-plugin" = "v0.12.0"
 ```
 
 ```rust
